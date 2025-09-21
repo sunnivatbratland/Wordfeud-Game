@@ -1,0 +1,8 @@
+Wordfeud is a word-based board game for 2 players. The goal is to score the most points by forming words on a 15x15 board, similar to Scrabble. Players take turns placing tiles from their rack onto the board to form valid words either horizontally or vertically (to the right horizontally, downwards vertically). Each tile has a point value, and special bonus squares like Double Letter (DL), Triple Word (TW), etc., increase the score when used. The player with the highest total score at the end wins. The game is finished when both players passes twice in a row, or when there are none tiles left in the bag and the next player has used all tiles in their rack. The point with having the enum "SHOWING_OVERLAY" is so that the players cannot see eachothers tiles.
+
+Players interact with the game using buttons for common actions. The Pass button allows players to skip their turn without making a move. The Clear button removes any tiles placed on the board during the current turn and returns them to the player's rack, which is useful for rethinking a move. To submit a word, players use the Play button (or press the Enter key), which checks the legality of the move, calculates the score including any bonus squares, and locks in the tiles if everything is valid.
+
+A pre-calculated score preview is shown as tiles are placed, but only if the tiles form a valid configuration—meaning they’re aligned correctly and connected to existing words. If the player attempts to play an invalid move (such as a disconnected or illegal word), a message will appear explaining the issue, and the move won't be accepted until it's corrected.
+
+
+https://youtu.be/h-y22DO1H6k
